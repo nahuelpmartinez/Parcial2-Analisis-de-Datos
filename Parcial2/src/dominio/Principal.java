@@ -25,7 +25,7 @@ public class Principal {
 		
 		for (Banco banco : listaBancos)
 		{
-			System.out.println("Ingrese los plazos fijos ofrecidos por el Banco Pronvincia en los ultimos 3 años");
+			System.out.println("Ingrese los plazos fijos ofrecidos por el Banco " + banco.getNombre() + " en los ultimos 3 años");
 			System.out.println("Año 2023: ");
 			double ano2023 = lector.nextDouble();
 			System.out.println("Año 2024: ");
@@ -82,3 +82,4 @@ public class Principal {
 	}
 
 }
+
